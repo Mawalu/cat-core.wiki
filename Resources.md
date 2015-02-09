@@ -1,0 +1,31 @@
+A short list of resources that are provided by the core and the core plugins
+
+## Nodes
+
+/nodes
+
+    [{ id, name, cjdnsIp }]
+
+/nodes/*:id*
+
+    { id, cjdnsIp, adminIp, adminPassword, adminPort, comment, name }
+
+## Groups
+
+/groups
+
+    [{ id, name }]
+
+/groups/*:id*
+
+    { id, name, comment, nodes[] }
+
+## Peers
+
+/peers; /peers/node/*:nodeid*; /peers/group/*:groupid*
+
+    [{ id, name, inbound }]
+
+/peers/*:id*
+
+    { id, name, node/group, password, ip (if outbound), cjdnsIp (if inbound) }
