@@ -8,7 +8,7 @@ A short list of resources that are provided by the core and the core plugins
 
 /nodes/*:id*
 
-    { id, cjdnsIp, adminIp, adminPassword, adminPort, comment, name }
+    { id, cjdnsIp, adminIp, adminPassword, adminPort, adapter, comment, name }
 
 ## Groups
 
