@@ -4,11 +4,13 @@ A short list of resources that are provided by the core and the core plugins
 
 /nodes
 
-    [{ id, name, cjdnsIp }]
+    [{ id, name, cjdnsIp, status }]
 
 /nodes/*:id*
 
-    { id, cjdnsIp, adminIp, adminPassword, adminPort, adapter, comment, name }
+    { id, cjdnsIp, adminIp, adminPassword, adminPort, adapter, comment, name, status }
+
+status can be "up" or "down"
 
 ## Groups
 
@@ -24,8 +26,10 @@ A short list of resources that are provided by the core and the core plugins
 
 /peers; /peers/node/*:nodeid*; /peers/group/*:groupid*
 
-    [{ id, name, inbound }]
+    [{ id, name, inbound, status }]
 
 /peers/*:id*
 
-    { id, name, node/group, password, ip (if outbound), cjdnsIp (if inbound) }
+    { id, name, node/group, password, ip (if outbound), cjdnsIp (if inbound), status }
+
+status can be: "up", "down", "disabled"
